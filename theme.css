@@ -1,0 +1,72 @@
+/* Identidad visual alineada con Landing-Node-bit-2; contenido independiente. */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+:root {
+  --ink:#21262f;
+  --muted:#607896;
+  --paper:#f5f7fa;
+  --white:#fff;
+  --dark:#0a1122;
+  --lime:#45c4fa;
+  --line:#e2e9f2;
+  --teal:#1273ec;
+}
+body,h1,h2,h3,.brand,.eyebrow,.button,.float-card strong,.service .number,.statement-side b,.sector .sector-no,.step .n {font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+body {background:#fff;color:var(--ink)}
+:focus-visible {outline:3px solid #22b5f5;outline-offset:4px}
+::selection {background:#1273ec;color:#fff}
+.top {background:#0a1122;border-color:#ffffff18}
+.brand {font-size:21px;letter-spacing:-.055em;gap:9px}
+.brand-symbol {width:34px;height:34px;fill:none;stroke:#45c4fa;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.brand-symbol path {stroke:#45c4fa}
+.brand-accent {color:#45c4fa}
+.nav-links {color:#adbbcd}
+.nav-links a:hover,.text-link:hover {color:#7ad3fd}
+.nav-cta {border-color:#ffffff38;border-radius:9px}
+.nav-cta:hover {background:#1273ec;border-color:#1273ec;color:#fff}
+.hero {background:radial-gradient(ellipse 45% 65% at 13% 25%,#1273ec2d,transparent 85%),radial-gradient(ellipse 45% 65% at 88% 25%,#22b5f528,transparent 85%),linear-gradient(150deg,#0a1122,#111c33 82%)}
+.hero .eyebrow {color:#7ad3fd}
+.eyebrow:before {background:currentColor}
+h1 {letter-spacing:-.065em}
+h1 em,.contact h2 span {background:linear-gradient(110deg,#45c4fa,#7ad3fd 48%,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-copy {color:#adbbcd}
+.button {background:linear-gradient(120deg,#22b5f5,#1273ec);border-color:#22b5f5;color:#fff;border-radius:9px;box-shadow:0 10px 30px #1273ec3d}
+.button:hover {background:linear-gradient(120deg,#45c4fa,#0b5fe0);color:#fff;box-shadow:0 13px 35px #1273ec60}
+.text-link {color:#eaeef4}
+.art-grid {background-image:linear-gradient(#ffffff0c 1px,transparent 1px),linear-gradient(90deg,#ffffff0c 1px,transparent 1px);background-size:64px 64px}
+.orbit {border-color:#7ad3fd45;box-shadow:0 0 110px #1273ec24}
+.orbit:before {border-color:#7ad3fd55}
+.orbit:after {border-color:#7ad3fd55}
+.orbit-center {background:linear-gradient(140deg,#45c4fa,#1273ec);border:1px solid #7ad3fd88;border-radius:28px;box-shadow:0 24px 100px #1273ec8c}
+.orbit-center svg {width:70px;height:70px;fill:none;stroke:#fff;stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round}
+.float-card {background:#14213bdc;border-color:#5c89bf70;backdrop-filter:blur(16px);border-radius:13px}
+.float-card small {color:#adbbcd}
+.float-card .dot {background:#34d399;box-shadow:0 0 12px #34d399}
+.hero-foot {border-color:#ffffff18;color:#8096b0}
+.hero-foot strong {color:#d3dbe6}
+.eyebrow.dark {color:#1273ec}
+.section-head h2,.statement h2,.contact h2 {letter-spacing:-.055em}
+.section-head p,.service p,.sector p,.step p {color:#607896}
+.service {border-color:#eaeef4;border-radius:16px;box-shadow:0 8px 28px #111c3308}
+.service:hover {box-shadow:0 20px 45px #1273ec1c;border-color:#b0e3ff}
+.service-icon {background:#ecf8ff;color:#1273ec;border-radius:12px}
+.service .number {color:#8096b0}
+.statement {background:linear-gradient(125deg,#ecf8ff,#f5f7fa 60%,#eaeef4)}
+.statement h2 span {color:#1273ec}
+.statement-side {color:#4b607c}
+.statement-side b {color:#0b5fe0}
+.sectors {background:#fff}
+.sector {background:#f5f7fa;border-color:#eaeef4;border-radius:14px}
+.sector .sector-no {color:#607896}
+.sector:nth-child(3) {background:linear-gradient(145deg,#111c33,#0b5fe0);border-color:#1273ec}
+.sector:nth-child(3) p {color:#d3dbe6}
+.sector:nth-child(3) .sector-no {color:#7ad3fd}
+.process {background:#f5f7fa}
+.steps,.step:nth-child(3),.step:nth-child(4) {border-color:#d3dbe6}
+.step:before {background:#1273ec;box-shadow:0 0 0 4px #d6f0ff}
+.step .n {color:#1273ec}
+.contact {background:radial-gradient(ellipse 50% 110% at 100% 0%,#1273ec55,transparent 70%),#0a1122}
+.contact .eyebrow {color:#7ad3fd}
+.footer {background:#080f1e;color:#8096b0}
+.footer .brand {font-size:18px}
+.footer .brand-symbol {width:26px;height:26px}
+@media(max-width:600px){.orbit-center svg {width:51px;height:51px}.brand-symbol {width:29px;height:29px}}
