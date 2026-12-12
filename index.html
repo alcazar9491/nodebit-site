@@ -59,7 +59,7 @@
     .hero-copy{color:var(--muted);font-size:18px;max-width:540px;margin-bottom:34px}.hero-copy strong{color:#fff}
     .price-row{display:flex;align-items:flex-end;gap:34px;flex-wrap:wrap}
     .price small{display:block;color:var(--muted);font-size:13px;font-weight:600;margin-bottom:2px}
-    .price b{font-size:clamp(44px,5vw,60px);font-weight:800;letter-spacing:-.05em;line-height:1}
+    .price b{font-size:clamp(38px,4.2vw,50px);font-weight:800;letter-spacing:-.05em;line-height:1}
     .price span{font-size:18px;font-weight:700;color:var(--dim);margin-left:6px}
     .actions{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
     .compare{background:linear-gradient(160deg,#111c33,#0c152b);border:1px solid var(--line2);border-radius:20px;padding:30px;box-shadow:0 30px 80px #00000060}
@@ -104,7 +104,8 @@
     .pricing-box{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#fff;border:1px solid #e2e9f2;border-radius:24px;overflow:hidden;box-shadow:0 30px 70px #0a112214}
     .pricing-left{padding:48px}.pricing-left .lead{color:var(--textmuted)}
     .pricing-right{background:linear-gradient(160deg,#0d1a3a,#0a1122);color:#fff;padding:48px;display:flex;flex-direction:column;justify-content:center}
-    .pricing-right .price b{font-size:clamp(52px,6vw,72px)}
+    .pricing-right .price b{font-size:clamp(44px,5vw,60px)}
+    .price .cur{font-size:14px;font-weight:700;color:var(--muted);margin-left:6px;letter-spacing:.04em}
     .pricing-right .note{color:var(--muted);font-size:14px;margin:14px 0 28px}
     .pricing .yes li{color:var(--text);font-size:16px}
     .pricing .yes{margin-top:24px}
@@ -137,7 +138,7 @@
           <h1 id="hero-title" data-i18n="hero.title">Your business doesn't fit in a <span class="grad">generic</span> <span class="grad">system</span><span class="dot-end">.</span></h1>
           <p class="hero-copy" data-i18n="hero.copy">We build the system that adapts to your processes, <strong>not the other way around</strong>. No tools you'll never use.</p>
           <div class="price-row">
-            <div class="price"><small data-i18n="price.from">From</small><b data-i18n="price.amount">470</b></div>
+            <div class="price"><small data-i18n="price.from">From</small><b data-i18n="price.amount">470</b><span class="cur" data-i18n="price.cur">USD</span></div>
             <div class="actions"><a class="button" href="https://wa.me/526461214378?text=Hi%2C%20I%20saw%20the%20custom%20software%20offer%20and%20I%27d%20like%20a%20quote." target="_blank" rel="noopener" data-i18n-attr="href:wa.link" data-i18n="cta.book">Book your assessment <span aria-hidden="true">→</span></a><a class="text-link" href="#process" data-i18n="hero.how">See how it works ↓</a></div>
           </div>
         </div>
@@ -214,7 +215,7 @@
             <ul class="yes" data-i18n="pc.list"><li>Only what your business needs</li><li>Designed around your processes</li><li>Grows with you, without overpaying</li><li>Visual demo included in your proposal</li></ul>
           </div>
           <div class="pricing-right">
-            <div class="price"><small data-i18n="pc.from">Custom software from</small><b data-i18n="price.amount">470</b></div>
+            <div class="price"><small data-i18n="pc.from">Custom software from</small><b data-i18n="price.amount">470</b><span class="cur" data-i18n="price.cur">USD</span></div>
             <p class="note" data-i18n="pc.note">The final price depends on the scope we define together in the assessment.</p>
             <a class="button big" href="https://wa.me/526461214378?text=Hi%2C%20I%20saw%20the%20custom%20software%20offer%20and%20I%27d%20like%20a%20quote." target="_blank" rel="noopener" data-i18n-attr="href:wa.link" data-i18n="cta.quote">Get a quote for your project <span aria-hidden="true">→</span></a>
           </div>
@@ -240,7 +241,7 @@
       'hero.chip':'Software a la medida',
       'hero.title':'Tu negocio no cabe en un sistema <span class="grad">genérico</span><span class="dot-end">.</span>',
       'hero.copy':'Desarrollamos el sistema que se adapta a tus procesos, <strong>no al revés</strong>. Sin herramientas que nunca vas a usar.',
-      'price.from':'Desde','price.amount':'7,700','cta.book':'Agenda tu diagnóstico <span aria-hidden="true">→</span>','hero.how':'Ver cómo funciona ↓',
+      'price.from':'Desde','price.amount':'7,700','price.cur':'MXN','cta.book':'Agenda tu diagnóstico <span aria-hidden="true">→</span>','hero.how':'Ver cómo funciona ↓',
       'cmp.label':'Comparación entre un sistema genérico y Node-Bit','cmp.noTitle':'El sistema genérico',
       'cmp.no':'<li>Módulos que nadie abre</li><li>Procesos forzados a encajar</li><li>Hojas de cálculo para tapar huecos</li>',
       'cmp.yesTitle':'Con Node-Bit',
